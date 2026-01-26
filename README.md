@@ -30,14 +30,6 @@ Passionate about **electronics**, **robotics**, and **industrial automation**.
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="left">
-
-![Stats](https://github-readme-stats.vercel.app/api?username=SEU_USERNAME&show_icons=true&theme=transparent)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USERNAME&layout=compact&theme=transparent)
-
-</div>
 
 ---
 
